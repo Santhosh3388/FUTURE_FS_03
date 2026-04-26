@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PowerFit Gym</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">💪 PowerFit</div>
+
+    <nav id="nav">
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-text">
+        <h1>Train Like a Beast</h1>
+        <p>Transform Your Body Today</p>
+        <button onclick="joinNow()">Join Now</button>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="fade">
+    <h2>About Us</h2>
+    <p>We provide world-class fitness training, modern equipment, and expert trainers to help you achieve your dream physique.</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="fade">
+    <h2>Our Services</h2>
+    <div class="cards">
+        <div class="card">🏋️ Weight Training</div>
+        <div class="card">🤸 Personal Training</div>
+        <div class="card">🧘 Yoga</div>
+        <div class="card">🥗 Diet Plans</div>
+    </div>
+</section>
+
+<!-- TRAINERS -->
+<section id="trainers" class="fade">
+    <h2>Our Trainers</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://i.pinimg.com/originals/32/1c/e9/321ce9f5f48596a733d91e8f8d269808.jpg">
+            <h3>Rahul</h3>
+            <p>Strength Coach</p>
+        </div>
+        <div class="card">
+            <img src="https://thumbs.dreamstime.com/b/muscular-athletic-young-man-do-exercises-gym-fitness-model-black-white-240492266.jpg">
+            <h3>Deepak</h3>
+            <p>Personal Trainer</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="gallery" class="fade">
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1">
+        <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61">
+    </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="fade">
+    <h2>Plans</h2>
+    <div class="cards">
+        <div class="card">Basic - ₹999</div>
+        <div class="card">Standard - ₹1499</div>
+        <div class="card">Premium - ₹1999</div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="fade">
+    <h2>Contact</h2>
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button onclick="sendMessage()">Send</button>
+</section>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/919999999999" class="whatsapp">💬</a>
+
+<!-- FOOTER -->
+<footer>
+    <center><p>© 2026 PowerFit Gym All rights reserved.</p></center>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
